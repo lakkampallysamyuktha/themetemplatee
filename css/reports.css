@@ -1,0 +1,18 @@
+body{background:linear-gradient(135deg,#e8f0fe,#f5f7fa);margin:0;font-family:'Inter',sans-serif}
+.reports-dashboard{min-height:100vh}
+.top-bar{background:rgba(255,255,255,0.8);backdrop-filter:blur(15px);padding:0.8rem 1.5rem;display:flex;align-items:center;gap:1rem;box-shadow:0 4px 10px rgba(0,0,0,0.05);flex-wrap:wrap}
+.top-bar .back-btn{display:inline-flex;align-items:center;gap:0.5rem;padding:0.5rem 1.2rem;background:rgba(255,255,255,0.75);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,0.6);border-radius:40px;color:var(--text-primary);font-weight:500;font-size:0.9rem;text-decoration:none;transition:all 0.25s ease;box-shadow:0 4px 12px rgba(0,0,0,0.04)}
+.top-bar .back-btn:hover{background:rgba(255,255,255,0.95);box-shadow:0 6px 16px rgba(0,0,0,0.08);transform:translateX(-2px);color:var(--primary)}
+.top-bar h2{margin:0;font-size:1.5rem;font-weight:700}
+.content{padding:1.5rem;max-width:1000px;margin:0 auto}
+.reports-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1rem;margin-bottom:1.5rem}
+.report-card{background:rgba(255,255,255,0.8);backdrop-filter:blur(12px);border-radius:16px;padding:1.5rem;text-align:center;border:1px solid rgba(255,255,255,0.6);box-shadow:0 8px 20px rgba(0,0,0,0.04);transition:0.2s}
+.report-card:hover{transform:translateY(-3px)}
+.report-icon{margin-bottom:0.8rem}
+.report-card h4{margin:0.5rem 0;font-size:1rem}
+.report-card p{font-size:0.8rem;color:var(--text-secondary);margin-bottom:1rem}
+.btn-small{background:transparent;border:1.5px solid var(--primary);color:var(--primary);padding:0.4rem 1rem;border-radius:20px;font-weight:600;cursor:pointer;font-size:0.8rem;transition:0.2s}
+.btn-small:hover{background:var(--primary);color:#fff}
+.btn-primary{background:var(--primary);color:#fff;border:none;border-radius:12px;padding:0.7rem 1.5rem;font-weight:600;cursor:pointer;display:inline-flex;align-items:center;gap:0.5rem;transition:0.2s;box-shadow:0 4px 12px rgba(46,125,50,0.3)}
+.btn-primary:hover{background:var(--primary-dark);transform:translateY(-1px)}
+@media(max-width:768px){.top-bar{padding:0.8rem 1rem}.top-bar h2{font-size:1.3rem}.reports-grid{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}.content{padding:1rem}}

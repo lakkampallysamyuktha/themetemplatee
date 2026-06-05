@@ -1,0 +1,18 @@
+body{background:linear-gradient(135deg,#e8f0fe,#f5f7fa);margin:0;font-family:'Inter',sans-serif}
+.help-dashboard{min-height:100vh}
+.top-bar{background:rgba(255,255,255,0.8);backdrop-filter:blur(15px);padding:0.8rem 1.5rem;display:flex;align-items:center;gap:1rem;box-shadow:0 4px 10px rgba(0,0,0,0.05);flex-wrap:wrap}
+.top-bar .back-btn{display:inline-flex;align-items:center;gap:0.5rem;padding:0.5rem 1.2rem;background:rgba(255,255,255,0.75);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,0.6);border-radius:40px;color:var(--text-primary);font-weight:500;font-size:0.9rem;text-decoration:none;transition:all 0.25s ease;box-shadow:0 4px 12px rgba(0,0,0,0.04)}
+.top-bar .back-btn:hover{background:rgba(255,255,255,0.95);box-shadow:0 6px 16px rgba(0,0,0,0.08);transform:translateX(-2px);color:var(--primary)}
+.top-bar h2{margin:0;font-size:1.5rem;font-weight:700}
+.content{padding:1.5rem;max-width:800px;margin:0 auto}
+.search-card{background:rgba(255,255,255,0.8);backdrop-filter:blur(12px);border-radius:16px;padding:1rem 1.5rem;margin-bottom:1.5rem;border:1px solid rgba(255,255,255,0.6)}
+.search-box{display:flex;align-items:center}
+.search-box input{border:none;outline:none;width:100%;font-size:1rem;margin-left:0.8rem;background:transparent}
+.card{background:rgba(255,255,255,0.8);backdrop-filter:blur(12px);border-radius:16px;padding:1.5rem;border:1px solid rgba(255,255,255,0.6);box-shadow:0 8px 20px rgba(0,0,0,0.04);margin-bottom:1.5rem}
+.faq-item{padding:1rem 0;border-bottom:1px solid rgba(0,0,0,0.05)}
+.faq-item:last-child{border-bottom:none}
+.faq-item strong{display:block;margin-bottom:0.3rem}
+.faq-item p{font-size:0.9rem;color:var(--text-secondary)}
+.btn-primary{background:var(--primary);color:#fff;border:none;border-radius:12px;padding:0.7rem 1.5rem;font-weight:600;cursor:pointer;display:inline-flex;align-items:center;gap:0.5rem;transition:0.2s;box-shadow:0 4px 12px rgba(46,125,50,0.3)}
+.btn-primary:hover{background:var(--primary-dark);transform:translateY(-1px)}
+@media(max-width:768px){.top-bar{padding:0.8rem 1rem}.top-bar h2{font-size:1.3rem}.content{padding:1rem}}

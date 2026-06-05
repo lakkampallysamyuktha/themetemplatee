@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard – HopeBridge Foundation</title>
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/admin-dashboard.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="dashboard-layout" id="adminDashboard">
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <svg width="36" height="36" viewBox="0 0 56 56" fill="none">
+                    <circle cx="28" cy="28" r="26" stroke="white" stroke-width="2.5"/>
+                    <path d="M18 30L26 22L34 30L28 38L22 30Z" fill="white" opacity="0.9"/>
+                    <circle cx="28" cy="20" r="4" fill="white"/>
+                </svg>
+                <span>HopeBridge</span>
+            </div>
+            <button class="sidebar-close" id="sidebarClose" aria-label="Close menu">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+            </button>
+            <nav class="sidebar-nav">
+                <a href="admin-dashboard.html" class="nav-item active">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+                    <span>Dashboard</span>
+                </a>
+                <a href="volunteers.html" class="nav-item">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                    <span>Volunteers</span>
+                </a>
+                <a href="donations.html" class="nav-item">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+                    <span>Donations</span>
+                </a>
+                <a href="reports.html" class="nav-item">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                    <span>Reports</span>
+                </a>
+                <a href="admin-settings.html" class="nav-item">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+                    <span>Settings</span>
+                </a>
+                <a href="help.html" class="nav-item">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+                    <span>Help</span>
+                </a>
+            </nav>
+            <div class="sidebar-footer">
+                <a href="404.html" class="nav-item logout-item">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9"/></svg>
+                    <span>Logout</span>
+                </a>
+            </div>
+        </aside>
+
+        <!-- Hamburger button with two icons -->
+        <button class="sidebar-toggle" id="sidebarToggle" aria-label="Toggle sidebar">
+            <svg class="icon-menu" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="3" y1="12" x2="21" y2="12"/>
+                <line x1="3" y1="6" x2="21" y2="6"/>
+                <line x1="3" y1="18" x2="21" y2="18"/>
+            </svg>
+            <svg class="icon-close" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display: none;">
+                <line x1="18" y1="6" x2="6" y2="18"/>
+                <line x1="6" y1="6" x2="18" y2="18"/>
+            </svg>
+        </button>
+
+        <main class="dashboard-main">
+            <!-- ══════ PROFESSIONAL HEADER CARD ══════ -->
+            <header class="dashboard-header">
+                <div class="header-card">
+                    <div class="greeting-box">
+                        <h2 id="greetingText">Good Morning</h2>
+                        <p class="greeting-sub">Here’s what’s happening today.</p>
+                    </div>
+                    <div class="user-badge" id="userBadge">
+                        <div class="user-avatar" id="userAvatar"></div>
+                        <div class="user-details">
+                            <span class="user-name-display" id="userNameDisplay">Admin</span>
+                            <span class="user-email-display" id="userEmailDisplay">admin@email.com</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="header-actions">
+                    <button class="icon-btn" aria-label="Notifications" onclick="window.location.href='404.html'">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+                    </button>
+                </div>
+            </header>
+
+            <section class="metrics-section">
+                <div class="metrics-grid" id="metricsGrid">
+                    <div class="metric-card">
+                        <div class="metric-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg></div>
+                        <div class="metric-info"><span class="metric-value" data-target="284750">0</span><span class="metric-label">Total Donations ($)</span><span class="metric-change positive">+12.5%</span></div>
+                    </div>
+                    <div class="metric-card">
+                        <div class="metric-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+                        <div class="metric-info"><span class="metric-value" data-target="1520">0</span><span class="metric-label">Active Volunteers</span><span class="metric-change positive">+8.3%</span></div>
+                    </div>
+                    <div class="metric-card">
+                        <div class="metric-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg></div>
+                        <div class="metric-info"><span class="metric-value" data-target="87">0</span><span class="metric-label">Projects Completed</span><span class="metric-change positive">+5.7%</span></div>
+                    </div>
+                    <div class="metric-card">
+                        <div class="metric-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></div>
+                        <div class="metric-info"><span class="metric-value" data-target="45620">0</span><span class="metric-label">People Helped</span><span class="metric-change positive">+15.2%</span></div>
+                    </div>
+                </div>
+                <div class="chart-section">
+                    <div class="chart-card"><h4>Monthly Donations</h4><div class="bar-chart"><div class="bar" style="--bar-height:65%;"><span class="bar-tooltip">$24,500</span></div><div class="bar" style="--bar-height:78%;"><span class="bar-tooltip">$29,300</span></div><div class="bar" style="--bar-height:55%;"><span class="bar-tooltip">$20,800</span></div><div class="bar" style="--bar-height:88%;"><span class="bar-tooltip">$33,100</span></div><div class="bar" style="--bar-height:72%;"><span class="bar-tooltip">$27,000</span></div><div class="bar highlight" style="--bar-height:95%;"><span class="bar-tooltip">$35,750</span></div></div></div>
+                    <div class="chart-card"><h4>Project Distribution</h4><div class="donut-chart-wrapper"><svg viewBox="0 0 120 120" class="donut-chart"><circle cx="60" cy="60" r="45" fill="none" stroke="#e8ecf1" stroke-width="18"/><circle cx="60" cy="60" r="45" fill="none" stroke="var(--primary)" stroke-width="18" stroke-dasharray="113 283" stroke-dashoffset="0" stroke-linecap="round" transform="rotate(-90 60 60)"/><circle cx="60" cy="60" r="45" fill="none" stroke="var(--accent)" stroke-width="18" stroke-dasharray="71 283" stroke-dashoffset="-113" stroke-linecap="round" transform="rotate(-90 60 60)"/><circle cx="60" cy="60" r="45" fill="none" stroke="var(--warning)" stroke-width="18" stroke-dasharray="57 283" stroke-dashoffset="-184" stroke-linecap="round" transform="rotate(-90 60 60)"/><circle cx="60" cy="60" r="45" fill="none" stroke="var(--info)" stroke-width="18" stroke-dasharray="42 283" stroke-dashoffset="-241" stroke-linecap="round" transform="rotate(-90 60 60)"/><text x="60" y="56" text-anchor="middle" font-size="14" font-weight="700" fill="var(--text-primary)">87</text><text x="60" y="72" text-anchor="middle" font-size="9" fill="var(--text-secondary)">Projects</text></svg><div class="donut-legend"><span><i style="background:var(--primary)"></i> Education 40%</span><span><i style="background:var(--accent)"></i> Health 25%</span><span><i style="background:var(--warning)"></i> Environment 20%</span><span><i style="background:var(--info)"></i> Other 15%</span></div></div></div>
+                </div>
+                <div class="activity-section"><h4>Recent Activity</h4><div class="activity-list"><div class="activity-item"><div class="activity-dot"></div><div class="activity-content"><p><strong>Sarah Johnson</strong> donated <strong>$500</strong></p><span>2 minutes ago</span></div></div><div class="activity-item"><div class="activity-dot"></div><div class="activity-content"><p><strong>New volunteer</strong> registered for community outreach</p><span>15 minutes ago</span></div></div><div class="activity-item"><div class="activity-dot"></div><div class="activity-content"><p><strong>Project "Clean Rivers"</strong> reached 80% milestone</p><span>1 hour ago</span></div></div><div class="activity-item"><div class="activity-dot"></div><div class="activity-content"><p><strong>Monthly report</strong> generated for June 2026</p><span>3 hours ago</span></div></div></div></div>
+            </section>
+        </main>
+    </div>
+    <script src="js/dashboard.js"></script>
+</body>
+</html>

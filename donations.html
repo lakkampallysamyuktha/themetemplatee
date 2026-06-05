@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Donations - Stackly Foundation</title>
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/donations.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="donations-dashboard">
+        <div class="top-bar">
+            <a href="javascript:history.back()" class="back-btn">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+                <span>Back</span>
+            </a>
+            <h2>Donations</h2>
+        </div>
+        <div class="content">
+            <!-- Goal progress -->
+            <div class="goal-card card">
+                <div class="goal-header">
+                    <h3>2026 Fundraising Goal</h3>
+                    <span>$284,750 of $500,000</span>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress-fill" style="width:57%"></div>
+                </div>
+                <div class="goal-stats">
+                    <div><strong>1,245</strong> <span>Donors</span></div>
+                    <div><strong>$229</strong> <span>Avg Donation</span></div>
+                    <div><strong>57%</strong> <span>Completed</span></div>
+                </div>
+            </div>
+
+            <!-- Recent transactions -->
+            <div class="card">
+                <h3>Recent Transactions</h3>
+                <div class="txn-list">
+                    <div class="txn-item">
+                        <div class="txn-info">
+                            <div class="txn-avatar" style="background:#FF8F00">SJ</div>
+                            <div>
+                                <div class="txn-name">Sarah Johnson</div>
+                                <div class="txn-date">June 4, 2026</div>
+                            </div>
+                        </div>
+                        <div class="txn-amount">+$500</div>
+                    </div>
+                    <div class="txn-item">
+                        <div class="txn-info">
+                            <div class="txn-avatar" style="background:#4CAF50">CG</div>
+                            <div>
+                                <div class="txn-name">Corporate Grant ABC</div>
+                                <div class="txn-date">June 2, 2026</div>
+                            </div>
+                        </div>
+                        <div class="txn-amount">+$5,000</div>
+                    </div>
+                    <div class="txn-item">
+                        <div class="txn-info">
+                            <div class="txn-avatar" style="background:#29B6F6">AN</div>
+                            <div>
+                                <div class="txn-name">Anonymous</div>
+                                <div class="txn-date">May 30, 2026</div>
+                            </div>
+                        </div>
+                        <div class="txn-amount">+$120</div>
+                    </div>
+                </div>
+            </div>
+
+            <button class="btn-primary" onclick="window.location.href='404.html'">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+                Record New Donation
+            </button>
+        </div>
+    </div>
+</body>
+</html>

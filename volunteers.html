@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Volunteers - Stackly</title>
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/volunteers.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="volunteers-dashboard">
+        <div class="top-bar">
+            <a href="javascript:history.back()" class="back-btn">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+                <span>Back</span>
+            </a>
+            <h2>Volunteer Management</h2>
+        </div>
+        <div class="content">
+            <!-- Stat cards -->
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-value">1,520</div>
+                    <div class="stat-label">Active Volunteers</div>
+                    <div class="stat-change positive">+8.3%</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value">48</div>
+                    <div class="stat-label">New This Month</div>
+                    <div class="stat-change positive">+12%</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value">12,450</div>
+                    <div class="stat-label">Hours Contributed</div>
+                    <div class="stat-change positive">+5.7%</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value">92%</div>
+                    <div class="stat-label">Retention Rate</div>
+                    <div class="stat-change positive">+2.1%</div>
+                </div>
+            </div>
+
+            <!-- Search & filters -->
+            <div class="controls-bar">
+                <div class="search-box">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                    <input type="text" placeholder="Search volunteers...">
+                </div>
+                <button class="btn-outline" onclick="window.location.href='404.html'">Filter</button>
+                <button class="btn-primary" onclick="window.location.href='404.html'">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M19 8v6M16 11h6"/></svg>
+                    Add Volunteer
+                </button>
+            </div>
+
+            <!-- Volunteer table -->
+            <div class="card table-card">
+                <h3>Volunteer Directory</h3>
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>Name</th>
+                            <th>Role</th>
+                            <th>Status</th>
+                            <th>Hours</th>
+                            <th>Joined</th>
+                            <th></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><div class="user-cell"><span class="avatar" style="background:#4CAF50">SJ</span> Sarah Johnson</div></td>
+                            <td>Team Lead</td>
+                            <td><span class="badge success">Active</span></td>
+                            <td>245</td>
+                            <td>May 2026</td>
+                            <td><a href="404.html" class="table-link">View</a></td>
+                        </tr>
+                        <tr>
+                            <td><div class="user-cell"><span class="avatar" style="background:#FF8F00">MC</span> Michael Chen</div></td>
+                            <td>Coordinator</td>
+                            <td><span class="badge success">Active</span></td>
+                            <td>189</td>
+                            <td>Apr 2026</td>
+                            <td><a href="404.html" class="table-link">View</a></td>
+                        </tr>
+                        <tr>
+                            <td><div class="user-cell"><span class="avatar" style="background:#29B6F6">AY</span> Amina Yusuf</div></td>
+                            <td>Volunteer</td>
+                            <td><span class="badge warning">Pending</span></td>
+                            <td>72</td>
+                            <td>Jun 2026</td>
+                            <td><a href="404.html" class="table-link">View</a></td>
+                        </tr>
+                    </tbody>
+                </table>
+                <div class="table-pagination">
+                    <span>1-3 of 48</span>
+                    <div>
+                        <button onclick="window.location.href='404.html'" disabled>Previous</button>
+                        <button onclick="window.location.href='404.html'">Next</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

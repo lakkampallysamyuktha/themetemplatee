@@ -1,0 +1,202 @@
+/* Full‑page hero cover */
+.hero-cover {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #0a1f0a; /* fallback */
+}
+
+/* Background image */
+.hero-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+}
+.hero-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(0.55);
+    transform: scale(1.02);
+    animation: slowZoom 20s infinite alternate ease-in-out;
+}
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, rgba(27,94,32,0.75) 0%, rgba(0,0,0,0.5) 100%);
+}
+
+/* Ambient floating shapes */
+.ambient-shapes {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+    pointer-events: none;
+}
+.shape {
+    position: absolute;
+    background: rgba(255,255,255,0.08);
+    border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%;
+    animation: floatShape 12s infinite ease-in-out;
+}
+.shape-1 { width: 160px; height: 160px; top: 10%; left: 5%; }
+.shape-2 { width: 100px; height: 100px; bottom: 15%; right: 10%; animation-delay: -4s; }
+.shape-3 { width: 130px; height: 130px; top: 60%; left: 45%; animation-delay: -8s; }
+.shape-4 { width: 90px; height: 90px; top: 20%; right: 25%; animation-delay: -2s; }
+.shape-5 { width: 110px; height: 110px; bottom: 30%; left: 15%; animation-delay: -6s; }
+
+/* Main content */
+.hero-content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    color: white;
+    padding: 2rem;
+    max-width: 700px;
+    animation: fadeInUp 1s ease-out;
+}
+
+.hero-text {
+    margin-bottom: 2.5rem;
+}
+
+.logo-animated {
+    display: inline-block;
+    margin-bottom: 1.5rem;
+    animation: pulseLogo 3s infinite ease-in-out;
+}
+
+.headline {
+    font-size: clamp(2.8rem, 8vw, 4.5rem);
+    font-weight: 800;
+    line-height: 1.1;
+    letter-spacing: -1px;
+    margin-bottom: 1.2rem;
+    text-shadow: 0 4px 20px rgba(0,0,0,0.4);
+    animation: fadeInUp 0.8s ease-out;
+}
+
+.subhead {
+    font-size: 1.2rem;
+    font-weight: 400;
+    opacity: 0.9;
+    max-width: 500px;
+    margin: 0 auto;
+    line-height: 1.6;
+    text-shadow: 0 2px 8px rgba(0,0,0,0.3);
+    animation: fadeInUp 1s ease-out 0.2s both;
+}
+
+/* Buttons */
+.hero-actions {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.2rem;
+    animation: fadeInUp 1s ease-out 0.4s both;
+}
+
+.btn-hero-primary {
+    background: white;
+    color: #1B5E20;
+    padding: 1rem 2.5rem;
+    border-radius: 50px;
+    font-weight: 700;
+    font-size: 1.2rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    transition: all 0.3s ease;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+    text-decoration: none;
+}
+.btn-hero-primary:hover {
+    background: #f0f0f0;
+    transform: translateY(-3px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.4);
+}
+.btn-hero-primary:active {
+    transform: translateY(0);
+}
+
+.signup-hint {
+    font-size: 0.95rem;
+    opacity: 0.85;
+}
+.link-glow {
+    color: #FFD54F;
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    transition: 0.2s;
+}
+.link-glow:hover {
+    color: white;
+    text-shadow: 0 0 8px rgba(255,255,255,0.5);
+}
+
+/* Scroll indicator */
+.scroll-indicator {
+    position: absolute;
+    bottom: 2rem;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 2;
+}
+.scroll-indicator span {
+    display: block;
+    width: 24px;
+    height: 24px;
+    border-right: 2px solid white;
+    border-bottom: 2px solid white;
+    transform: rotate(45deg);
+    animation: scrollBounce 2s infinite;
+    opacity: 0.8;
+}
+
+/* Keyframes */
+@keyframes slowZoom {
+    0% { transform: scale(1.02); }
+    100% { transform: scale(1.08); }
+}
+@keyframes floatShape {
+    0%, 100% { transform: translate(0, 0) rotate(0deg); }
+    25% { transform: translate(15px, -25px) rotate(5deg); }
+    50% { transform: translate(-10px, -40px) rotate(-3deg); }
+    75% { transform: translate(-20px, -15px) rotate(2deg); }
+}
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+@keyframes pulseLogo {
+    0% { transform: scale(1); opacity: 1; }
+    50% { transform: scale(1.08); opacity: 0.85; }
+    100% { transform: scale(1); opacity: 1; }
+}
+@keyframes scrollBounce {
+    0%, 100% { transform: rotate(45deg) translateY(0); opacity: 0.8; }
+    50% { transform: rotate(45deg) translateY(6px); opacity: 0.4; }
+}
+
+/* Mobile adjustments */
+@media (max-width: 600px) {
+    .headline {
+        font-size: 2.5rem;
+    }
+    .subhead {
+        font-size: 1rem;
+    }
+    .btn-hero-primary {
+        padding: 0.85rem 2rem;
+        font-size: 1rem;
+    }
+}

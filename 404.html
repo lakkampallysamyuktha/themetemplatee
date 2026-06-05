@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>404 - Page Not Found | Stackly Foundation</title>
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/404.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="notfound-container">
+        <div class="notfound-card" id="notfoundCard">
+            <div class="notfound-visual">
+                <img
+                    src="https://images.unsplash.com/photo-1501854140801-50d01698950b?w=800&fm=webp&fit=crop&crop=center"
+                    alt="Scenic path"
+                    class="notfound-bg"
+                    loading="eager"
+                >
+                <div class="notfound-overlay"></div>
+                <div class="notfound-number">404</div>
+            </div>
+            <div class="notfound-content">
+                <h2>Lost Your Way?</h2>
+                <p>The page you're looking for doesn't exist or has been moved. Let's get you back on track.</p>
+                <div class="notfound-actions">
+                    <a href="index.html" class="btn-primary">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12l2-2m0 0l7-7 7 7M13 5v6h6"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg>
+                        <span>Go Home</span>
+                    </a>
+                    <a href="javascript:void(0)" class="btn-secondary" id="goBackBtn">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+                        <span>Go Back</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="notfound-particles" aria-hidden="true">
+            <span class="particle"></span><span class="particle"></span><span class="particle"></span>
+            <span class="particle"></span><span class="particle"></span><span class="particle"></span>
+        </div>
+    </div>
+    <script>
+        document.getElementById('goBackBtn').addEventListener('click', function(e) {
+            e.preventDefault();
+            // Try to go back; if it works, the page unloads and timeout won't fire
+            window.history.back();
+            // Fallback: if history is empty or cannot go back, redirect to home after a short delay
+            setTimeout(function() {
+                window.location.href = 'index.html';
+            }, 100);
+        });
+    </script>
+</body>
+</html>
